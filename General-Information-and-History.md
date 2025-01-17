@@ -12,6 +12,6 @@ The code is usually entered during the title screen, before the game demo begins
 ↑↑↓↓←→←→ B A
 
 ## Implementations
-There are many ways of implementing a Konami code on your website. Some sites will redirect you to a hidden page or a cute cat video (Yay for cat videos!) while others do other cool stuff like an Asteroids game that lets you destroy the entire webpage. The Konami Code module for Drupal supports many features that can be enabled with the click of a button. Please refer to the following [list](https://www.drupal.org/docs/8/modules/konami-code/list-of-available-actions) for a complete overview of all the available actions in the Drupal 8 Konami Code module.
+There are many ways of implementing a Konami code on your website. Some sites will redirect you to a hidden page or a cute cat video (Yay for cat videos!) while others do other cool stuff like an Asteroids game that lets you destroy the entire webpage. The Konami Code module for Backdrop supports many features that can be enabled with the click of a button. 
 
 Main source of information: [Contra.wikia.com](http://contra.wikia.com/wiki/Konami_Code) and [Wikipedia](https://en.wikipedia.org/wiki/Konami_Code) check out their dedicated pages for the complete history and alternate cheat codes since this is a heavily slimmed down version of those pages.
